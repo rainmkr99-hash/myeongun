@@ -322,7 +322,7 @@ var d=null!=c&&c.hydratedSources||null,e=!1,f="",g=aj;null!==c&&void 0!==c&&(!0=
 function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmountComponentAtNode=function(a){if(!Vd(a))throw Error(m(40));return a._reactRootContainer?(yb(function(){Wd(null,null,a,!1,function(){a._reactRootContainer=null;a[Ja]=null})}),!0):!1};Q.unstable_batchedUpdates=Tf;Q.unstable_renderSubtreeIntoContainer=function(a,b,c,d){if(!Vd(c))throw Error(m(200));if(null==a||void 0===a._reactInternals)throw Error(m(38));return Wd(a,b,c,!1,d)};Q.version="18.3.1-next-f1338f8080-20240426"});
 })();
 </script>
-<script>/* 앱 본체 v1.22.0 — Babel 7.26.4로 빌드 시점 변환(완성본에 Babel 미포함). v1.22: 만세력 정밀화 — 절입 시각을 천문 계산으로 미리 구한 표(1900~2150년)로 판정, 밤 11시대 출생의 날짜·시주 처리 세 가지(23시에 날 바뀜 / 자정에 날 바뀜·시주 이어 감 / 자정에 날 바뀜·시주 그날 기준), 교운을 실제 출생 시각 기준으로 날짜까지 계산, 태양시 보정은 일주·시주에만 쓰고 절입·대운은 시계 시각으로 견줌, 달 기간 표기를 정오 기준과 맞춤, 대운이 바뀌는 해에 다른 쪽 대운으로 본 순위를 함께 표시. 등급 계산식은 그대로. v1.21: 분야 운의 "직업·시험운"을 "직업운"과 "문서·시험운" 두 장으로 나눔 — 문서·명예 몫을 만든 글자가 관성(자리·책임)이면 직업에 온전히·문서·시험에 절반, 인성(문서·공부)이면 그 반대, 가릴 수 없으면 양쪽에 온전히 적는 갈래(docSplit)로 표시를 정하고, 문장도 분야마다 따로 둠. 등급·백분위·순위·영역 점수는 그대로. v1.20: 상태 판정 — 원국+대운·세운·월운·일운을 한 상태로 놓고 합·충·극·통관을 거친 실효 세력의 균형이 운 한 기둥으로 얼마나 바뀌는지로 년·월·일 등급·순위를 매김(손잡이 30묶음 평균, 실측 기록에 맞춘 값). 넣은 명식의 기둥으로 계산(종격·화격은 기존 판정), 사건은 기존 계산 유지, 영역 점수·풀이 문장은 상태 판정에 맞춤(풀이 간결판), 등급 옆에 기존 방식 판정을 작게 표시. v1.19.0: 한 해의 모양(과정)과 결과(순위) 분리 — 전반 무겁고 최고 달이 연말(亥·子·丑월)이면 "연말에 거두는 해(결과는 좋되 과정이 긺)" 또는 "연말에야 숨 돌리는 해"로 년운 보고서에 쓰고, 그런 해의 월운 풀이에 "이달의 무거움은 과정/이달이 결실의 자리" 한 줄. v1.18.1: 운세 영역을 옆으로 밀면 년운 탭은 해, 월운 탭은 달, 일운 탭은 날 단위로 이동. 년운 띠에 ‹ › 화살표. v1.18.0: 일운 탭에 오늘부터 7일 띠, 월운 탭에 그 달 달력(날을 누르면 일운으로, 달을 옮기면 월운도 이동), 년운 탭에 열두 달 띠(달을 누르면 월운으로). v1.17.0: 일운 탭에 달력 — 그 달의 일운 등급을 색으로 한눈에, 오늘부터 7일 테두리 강조, "가장 나은 날·피할 날" 한 줄, 칸을 누르면 그날 일운(새 규칙·문장 없음). v1.16.3: 중화 명식에도 재극인(재성이 인성을 침 — 기다리는 서류·시험 결과·승인이 늦어지는 자리) 해석 적용(점수 0, 반값), 월·일운 풀이에 십성 문장 항상 포함, 12신살 이름 "월살살" 중복 수정. v1.16.2: 충·형을 맞는 원국 글자의 십성(무엇이 흔들리는지 — 여명 관성=직장·남편, 남명 관성=직장·자식, 남명 재성=돈·아내 …)을 사건 설명 머리에 표시. v1.16.1: 일운 실측 보정 — 형의 중첩(대운·월운 글자와의 형 누적), 기둥 복음 재점화, 土끼리 충·형은 위장·소화기로 배분, 한쪽 무거움/열림 배지, 일운 문턱 상향, 연속 무거움(후유증) 문장. v1.16.0: 엇갈림(양면) 판정 — 영역 점수가 한쪽은 열리고 한쪽은 무거우면 머리 배지·풀이에 "○○은 열리고 ○○은 무겁다"로 표시; 충·형의 방향(어느 궁의 일인지) 문장 — 시지(자녀)·년지(윗사람)·월지(직장)·일지(나)별로 체감이 다름; 시지·년지 큰 충 설명문 강화. v1.15.1: 월 라벨 실측 보정 — 삼중 복음(운 지지 = 원국 지지 = 대운 지지) 2.5배, 복음 재점화(복음 글자가 원국에서 맺던 충·형이 되살아남), 세운 복음(월운 지지 = 세운 지지) −0.25. v1.15.0: 십성 상호작용(상관견관·겁재탈재·편인도식·재극인/재손인·식신제살·재생살·상관생재/설기·관살혼잡) 판정과 풀이 반영(점수 0 — 실측 대조에서 순위 판별력을 떨어뜨려 해석에만 사용), 12신살 점수 손잡이(기본 0), 월운: 대운 교체 전후 6개월 비율 혼합·세운↔월운 천간 충합·조후 배율 손잡이. v1.14.0: 대운 전·후반 분리(천간/지지 가중, 약하게), 월운에 대운 점수 직접 가산, 천간 합화 성립 조건(월령·운지·쟁합·극)과 화신 희기, 화격(化氣格)·가종격 판정, 12신살 전체·홍염·금여·암록·학당·천의·고신·과숙·천라지망, 육친 확장(아들·딸·시댁·장모). v1.13.0: 년운 신년운세 — 7개 절(올해의 주제·한 해의 흐름·큰 사건·시기별·분야별·조심할 일·이렇게 쓰면 좋은 해), 월별 등급·사건 꼬리표, 분야별 최고·최저 달, 교운기·세운병림·공망·복음·천극지충 특기, 올해의 한 문장. v1.12.1: 일운에도 "오늘의 이야기" 풀이(두 단락 — 이달 바탕·들어오는 기운·바닥 흐름 / 사건 1건·진취·조심·마무리), 삼형 A·B급 구분 문구, 격국 운 설명문 간소화. v1.12.0: 서사(敍) — 총사주에 삶의 이야기 4단락(學 학업·학벌 / 業 직업·적성 / 時 벌일 때와 지킬 때 / 家 가족관계: 육친·궁위·신살·공망·대운·세운 종합), 년운·월운에 "이 해/이달의 이야기" 풀이(바탕·들어오는 기운·사건·진취/조심·시기·마무리). 원국 천간합 이름 키 오류 수정, 한자 뒤 조사 보정. v1.11.0: 대운 맥락 — 대운 기둥을 원국에 대해 같은 규칙(오행 희기·관계·신살·조후·격국)으로 평가한 점수를 년운에 0.35 가산(월운·일운은 년운 맥락을 통해 전달), 교운기는 두 대운 평균, 유년(만 20세 미만) 일지·시지 관계 비중 절반. v1.10.0: 총사주 보강 — 宮(궁위: 네 기둥을 시기·사람의 자리로 읽고 지지 십성 + 일간 기준 십이운성), 煞(원국 신살·공망: 천을귀인·양인·백호·괴강·도화·역마·화개·문창·월덕·천덕·공망), 器에 없는/과다 십성군 진단과 종격 표시, 補에 궁통보감 조후용신 글자. v1.9.1: 실측 보정(사건 우선 — 충·형 급소 완화 하한 0.7, 합 보너스 상한, 귀인·조후 0.5, 삼형 2.0, 충 월령 가중, 지지 복음, 양인운 감점, 격국 운(파격은 항상·상신은 신강만), 상신 합거). v1.9: 궁통보감 조후용신표(10×12)·종격(종아·종재·종관·종왕·종강) 희기 반전·충 종류 차등(왕지/생지/고지)·탐합망충·방합·육합 화기·양인충/백호충 감점·삼합 원국 뿌리 가중·세운병림·대운 천간 합충·교운기·투출. v1.6: 일운 정밀화(천간 관계·천극지충·복음·반합·덕귀인·뿌리 세기·급소 연속 희기·월운 맥락). v1.7: 핵심 3문장 한 줄화(원리 용어 제거, 꼬리표), 분야 상황+행동 압축 및 힘/조심 표시, 총운 압축. v1.8: 정밀화 항목을 월운·년운에도 적용(위치 가중은 기간별), 월운에 년운 맥락 1/4 가산, 월운·년운 핵심 네 줄(리듬: 좋은 날·조심할 날 / 달력: 좋은 달·조심할 달), 분야·총운 압축을 월·년에도 적용 */
+<script>/* 앱 본체 v1.23.0 — Babel 7.26.4로 빌드 시점 변환(완성본에 Babel 미포함). v1.23: 보여 주는 방식 세 가지 — ① 일운에 '이달 흐름'(달의 등급)과 '오늘 자체'(같은 절기월의 날들 가운데 그날 글자만으로 본 자리)를 따로 표시 ② 분야 운의 힘 실림·보통·조심을 절대 문턱(±0.3) 대신 그 층의 분포 안 자리로 정함('조심'이 늘 뜨던 쏠림 해소, 비율은 길·흉과 같음). 풀이 문장의 할 일·조심할 곳과 엇갈림 배지도 같은 기준으로 맞춤 ③ 균형이 중간인 명식은 목표 균형값(0.58~0.69)에 따라 순위가 크게 달라지는 해·달에 '목표값에 민감'과 범위를 표시. 등급·순위 계산은 그대로. 밤 11시대 출생의 처리는 세 갈래 고르기에서 '야자시 적용' 체크 하나로 줄임(켜면 그날로 보고 시주는 이어 감, 끄면 23시에 날이 바뀜). 가산 방식의 대운 평가에 교운기 감점이 섞여 보는 순서에 따라 값이 달라지던 결함을 고침. v1.22: 만세력 정밀화 — 절입 시각을 천문 계산으로 미리 구한 표(1900~2150년)로 판정, 밤 11시대 출생의 날짜·시주 처리 세 가지(23시에 날 바뀜 / 자정에 날 바뀜·시주 이어 감 / 자정에 날 바뀜·시주 그날 기준), 교운을 실제 출생 시각 기준으로 날짜까지 계산, 태양시 보정은 일주·시주에만 쓰고 절입·대운은 시계 시각으로 견줌, 달 기간 표기를 정오 기준과 맞춤, 대운이 바뀌는 해에 다른 쪽 대운으로 본 순위를 함께 표시. 등급 계산식은 그대로. v1.21: 분야 운의 "직업·시험운"을 "직업운"과 "문서·시험운" 두 장으로 나눔 — 문서·명예 몫을 만든 글자가 관성(자리·책임)이면 직업에 온전히·문서·시험에 절반, 인성(문서·공부)이면 그 반대, 가릴 수 없으면 양쪽에 온전히 적는 갈래(docSplit)로 표시를 정하고, 문장도 분야마다 따로 둠. 등급·백분위·순위·영역 점수는 그대로. v1.20: 상태 판정 — 원국+대운·세운·월운·일운을 한 상태로 놓고 합·충·극·통관을 거친 실효 세력의 균형이 운 한 기둥으로 얼마나 바뀌는지로 년·월·일 등급·순위를 매김(손잡이 30묶음 평균, 실측 기록에 맞춘 값). 넣은 명식의 기둥으로 계산(종격·화격은 기존 판정), 사건은 기존 계산 유지, 영역 점수·풀이 문장은 상태 판정에 맞춤(풀이 간결판), 등급 옆에 기존 방식 판정을 작게 표시. v1.19.0: 한 해의 모양(과정)과 결과(순위) 분리 — 전반 무겁고 최고 달이 연말(亥·子·丑월)이면 "연말에 거두는 해(결과는 좋되 과정이 긺)" 또는 "연말에야 숨 돌리는 해"로 년운 보고서에 쓰고, 그런 해의 월운 풀이에 "이달의 무거움은 과정/이달이 결실의 자리" 한 줄. v1.18.1: 운세 영역을 옆으로 밀면 년운 탭은 해, 월운 탭은 달, 일운 탭은 날 단위로 이동. 년운 띠에 ‹ › 화살표. v1.18.0: 일운 탭에 오늘부터 7일 띠, 월운 탭에 그 달 달력(날을 누르면 일운으로, 달을 옮기면 월운도 이동), 년운 탭에 열두 달 띠(달을 누르면 월운으로). v1.17.0: 일운 탭에 달력 — 그 달의 일운 등급을 색으로 한눈에, 오늘부터 7일 테두리 강조, "가장 나은 날·피할 날" 한 줄, 칸을 누르면 그날 일운(새 규칙·문장 없음). v1.16.3: 중화 명식에도 재극인(재성이 인성을 침 — 기다리는 서류·시험 결과·승인이 늦어지는 자리) 해석 적용(점수 0, 반값), 월·일운 풀이에 십성 문장 항상 포함, 12신살 이름 "월살살" 중복 수정. v1.16.2: 충·형을 맞는 원국 글자의 십성(무엇이 흔들리는지 — 여명 관성=직장·남편, 남명 관성=직장·자식, 남명 재성=돈·아내 …)을 사건 설명 머리에 표시. v1.16.1: 일운 실측 보정 — 형의 중첩(대운·월운 글자와의 형 누적), 기둥 복음 재점화, 土끼리 충·형은 위장·소화기로 배분, 한쪽 무거움/열림 배지, 일운 문턱 상향, 연속 무거움(후유증) 문장. v1.16.0: 엇갈림(양면) 판정 — 영역 점수가 한쪽은 열리고 한쪽은 무거우면 머리 배지·풀이에 "○○은 열리고 ○○은 무겁다"로 표시; 충·형의 방향(어느 궁의 일인지) 문장 — 시지(자녀)·년지(윗사람)·월지(직장)·일지(나)별로 체감이 다름; 시지·년지 큰 충 설명문 강화. v1.15.1: 월 라벨 실측 보정 — 삼중 복음(운 지지 = 원국 지지 = 대운 지지) 2.5배, 복음 재점화(복음 글자가 원국에서 맺던 충·형이 되살아남), 세운 복음(월운 지지 = 세운 지지) −0.25. v1.15.0: 십성 상호작용(상관견관·겁재탈재·편인도식·재극인/재손인·식신제살·재생살·상관생재/설기·관살혼잡) 판정과 풀이 반영(점수 0 — 실측 대조에서 순위 판별력을 떨어뜨려 해석에만 사용), 12신살 점수 손잡이(기본 0), 월운: 대운 교체 전후 6개월 비율 혼합·세운↔월운 천간 충합·조후 배율 손잡이. v1.14.0: 대운 전·후반 분리(천간/지지 가중, 약하게), 월운에 대운 점수 직접 가산, 천간 합화 성립 조건(월령·운지·쟁합·극)과 화신 희기, 화격(化氣格)·가종격 판정, 12신살 전체·홍염·금여·암록·학당·천의·고신·과숙·천라지망, 육친 확장(아들·딸·시댁·장모). v1.13.0: 년운 신년운세 — 7개 절(올해의 주제·한 해의 흐름·큰 사건·시기별·분야별·조심할 일·이렇게 쓰면 좋은 해), 월별 등급·사건 꼬리표, 분야별 최고·최저 달, 교운기·세운병림·공망·복음·천극지충 특기, 올해의 한 문장. v1.12.1: 일운에도 "오늘의 이야기" 풀이(두 단락 — 이달 바탕·들어오는 기운·바닥 흐름 / 사건 1건·진취·조심·마무리), 삼형 A·B급 구분 문구, 격국 운 설명문 간소화. v1.12.0: 서사(敍) — 총사주에 삶의 이야기 4단락(學 학업·학벌 / 業 직업·적성 / 時 벌일 때와 지킬 때 / 家 가족관계: 육친·궁위·신살·공망·대운·세운 종합), 년운·월운에 "이 해/이달의 이야기" 풀이(바탕·들어오는 기운·사건·진취/조심·시기·마무리). 원국 천간합 이름 키 오류 수정, 한자 뒤 조사 보정. v1.11.0: 대운 맥락 — 대운 기둥을 원국에 대해 같은 규칙(오행 희기·관계·신살·조후·격국)으로 평가한 점수를 년운에 0.35 가산(월운·일운은 년운 맥락을 통해 전달), 교운기는 두 대운 평균, 유년(만 20세 미만) 일지·시지 관계 비중 절반. v1.10.0: 총사주 보강 — 宮(궁위: 네 기둥을 시기·사람의 자리로 읽고 지지 십성 + 일간 기준 십이운성), 煞(원국 신살·공망: 천을귀인·양인·백호·괴강·도화·역마·화개·문창·월덕·천덕·공망), 器에 없는/과다 십성군 진단과 종격 표시, 補에 궁통보감 조후용신 글자. v1.9.1: 실측 보정(사건 우선 — 충·형 급소 완화 하한 0.7, 합 보너스 상한, 귀인·조후 0.5, 삼형 2.0, 충 월령 가중, 지지 복음, 양인운 감점, 격국 운(파격은 항상·상신은 신강만), 상신 합거). v1.9: 궁통보감 조후용신표(10×12)·종격(종아·종재·종관·종왕·종강) 희기 반전·충 종류 차등(왕지/생지/고지)·탐합망충·방합·육합 화기·양인충/백호충 감점·삼합 원국 뿌리 가중·세운병림·대운 천간 합충·교운기·투출. v1.6: 일운 정밀화(천간 관계·천극지충·복음·반합·덕귀인·뿌리 세기·급소 연속 희기·월운 맥락). v1.7: 핵심 3문장 한 줄화(원리 용어 제거, 꼬리표), 분야 상황+행동 압축 및 힘/조심 표시, 총운 압축. v1.8: 정밀화 항목을 월운·년운에도 적용(위치 가중은 기간별), 월운에 년운 맥락 1/4 가산, 월운·년운 핵심 네 줄(리듬: 좋은 날·조심할 날 / 달력: 좋은 달·조심할 달), 분야·총운 압축을 월·년에도 적용 */
 const {
   useState,
   useMemo,
@@ -405,9 +405,9 @@ function termIndexAt(jd) {
   return lo;
 }
 /* 자시(밤 11시대 출생) 처리 — zi
-   "C": 23시에 날이 바뀐다(기본). 일주도 시주도 다음 날 기준
-   "B": 자정에 날이 바뀌고 시주는 이어 간다(야자시). 일주는 그날, 시주의 천간은 다음 날 일간 기준
-   "A": 자정에 날이 바뀌고 시주도 그날 일간 기준(v1.21까지의 '야자시 적용')
+   "C": 23시에 날이 바뀐다(기본 — '야자시 적용'을 끈 것). 일주도 시주도 다음 날 기준
+   "B": 야자시('야자시 적용'을 켠 것). 자정에 날이 바뀌고 시주는 이어 간다 — 일주는 그날, 시주의 천간은 다음 날 일간 기준
+   "A": 자정에 날이 바뀌고 시주도 그날 일간 기준(v1.21까지의 '야자시 적용'). 화면에서 새로 고르는 길은 없고, 그렇게 저장된 명식만 그대로 읽는다
    abs: 절입과 견줄 시각(시계 시각을 지금의 한국 표준시로 옮긴 것). 없으면 넘겨받은 시각을 그대로 쓴다.
    넘겨받은 y·m·d·hh·mm은 일주와 시주를 정하는 시각(출생지 태양시)이다. */
 function getPillars(y, m, d, hh, mm, {
@@ -981,7 +981,7 @@ const STRENGTH_POS_W = {
   timeB: 10
 }; // 신강약 위치 가중
 const STRENGTH_CUTS = [0.4, 0.6]; // 부조율 컷: 미만 신약 / 초과 신강
-const DIST_CACHE_MAX = 300; // 분포 캐시 상한(초과 시 비움 — 재계산 가능하므로 안전)
+const DIST_CACHE_MAX = 900; // 분포 캐시 상한(초과 시 비움 — 재계산 가능하므로 안전). v1.23: 분야 기준선·민감도 캐시가 늘어 300 → 900
 const W_CHUNG = 1.0,
   W_HYUNG = 1.0; // 충·형 감점 기본치
 const W_YUKHAP_ILJI = 0.7,
@@ -990,7 +990,7 @@ const W_SAMHAP = 1.0,
   W_JOHU = 0.5,
   W_GWIIN = 0.5; // 삼합·조후·천을귀인 (v1.9.1 실측 보정: 조후·귀인은 완충이지 사건을 덮지 못한다 — 1.0→0.5)
 const SAMHYUNG_PENALTY = 2.0; // (v1.9.1: 1.5→2.0) // 삼형 완성 감점 — 완성 시 구성 이형·충의 중복 감점 금지
-const CLUE_MIN = 0.2; // 월운 반전 단서로 인정할 영역 점수 최소 크기
+const CLUE_MIN = 0.2; // 월운 반전 단서로 인정할 영역 점수 최소 크기 (v1.23부터 쓰지 않음 — 단서는 분야 카드의 경계를 따른다)
 /* ─── v1.6 일운 정밀화 상수 (일운 전용 — 월운·년운 판정에는 영향 없음) ─── */
 const DAY_POS_W = {
   일지: 1.0,
@@ -1911,8 +1911,9 @@ function evaluateLuck(kind, luckP, prof, ctx = {}) {
       });
     }
   }
-  /* ─── v1.9 교운기(交運期) — 대운이 바뀌는 해와 그 전후 1년 (년운 전용, 분포에도 동일 적용) ─── */
-  if (kind === "year" && ctx.year != null && prof.dw && prof.dw.list) {
+  /* ─── v1.9 교운기(交運期) — 대운이 바뀌는 해와 그 전후 1년 (년운 전용, 분포에도 동일 적용) ───
+     v1.23: 대운 기둥 자체를 평가할 때(label "대운")는 넣지 않는다. 그 값은 캐시에 두고 여러 해가 함께 쓰는데, 처음 부른 해가 교운기냐에 따라 값이 달라져 보는 순서에 따라 가산 방식 점수가 조금씩 달라졌다 */
+  if (kind === "year" && ctx.label !== "대운" && ctx.year != null && prof.dw && prof.dw.list) {
     const gy = prof.dw.list.find(x => Math.abs(x.from.y - ctx.year) <= 1 && x.from.y >= prof.birthYear + 1);
     if (gy) {
       const v = -W_GYOUN;
@@ -2782,16 +2783,33 @@ function stStateU(prof, lucks, p, det) {
   return -Math.abs(r - p.rT);
 }
 const _stCache = new Map();
-function stateEngineFor(prof) {
+function stateEngineFor(prof, rTfix) {
   if (!prof || !prof.natal || !prof.dw) return null;
   if (frameOf(prof).type !== "정격") return null; // 종격·화격은 '균형' 논리가 아니라 '따름' 논리 — 기존 판정
-  const key = profKeyBase(prof);
+  const key = profKeyBase(prof) + (rTfix != null ? "|rT" + rTfix : "");
   if (_stCache.has(key)) return _stCache.get(key);
-  const sets = ST_PARAMS.map(arr => {
+  let sets = ST_PARAMS.map(arr => {
     const p = {};
     ST_KEYS.forEach((k, i) => p[k] = arr[i]);
+    if (rTfix != null) p.rT = rTfix; // v1.23 목표 균형값만 바꿔 보는 길(민감도 표시용)
     return p;
   });
+  // 목표값을 고정해 보는 엔진은 같은 묶음을 한 번만 계산하고 그 횟수를 무게로 준다. 본 판정의 엔진은 서른 묶음 그대로(무게 1)
+  let wts = sets.map(() => 1);
+  if (rTfix != null) {
+    const seen = new Map(), uniq = [], w = [];
+    for (const p of sets) {
+      const k = ST_KEYS.map(x => p[x]).join(",");
+      if (seen.has(k)) w[seen.get(k)]++;else {
+        seen.set(k, uniq.length);
+        uniq.push(p);
+        w.push(1);
+      }
+    }
+    sets = uniq;
+    wts = w;
+  }
+  const wSum = wts.reduce((a, b) => a + b, 0);
   const memo = sets.map(() => new Map());
   const U0 = sets.map(p => stStateU(prof, [], p));
   const kk = P => P[0] * 12 + P[1];
@@ -2810,29 +2828,30 @@ function stateEngineFor(prof) {
   function parts(dwP, yP, mP, dP) {
     let ys = 0, mo = 0, ms = 0, dso = 0, ds = 0;
     for (let i = 0; i < sets.length; i++) {
-      const p = sets[i];
+      const p = sets[i], w = wts[i];
       const D = dwP ? [lk(dwP, p.pD)] : [];
       const dk = dwP ? "D" + kk(dwP) : "D-";
       const uD = Uof(i, dk, D);
       const ky = dk + "Y" + kk(yP);
       const uY = Uof(i, ky, [...D, lk(yP, p.pY)]);
       const y = uY - uD + p.aD * (uD - U0[i]);
-      ys += y;
+      ys += w * y;
       if (!mP) continue;
       const km = ky + "M" + kk(mP);
       const uM = Uof(i, km, [...D, lk(yP, p.pY), lk(mP, p.pM)]);
       const mOwn = uM - uY, m = mOwn + p.aY * y;
-      mo += mOwn;
-      ms += m;
+      mo += w * mOwn;
+      ms += w * m;
       if (!dP) continue;
       const ud = Uof(i, km + "d" + kk(dP), [...D, lk(yP, p.pY), lk(mP, p.pM), lk(dP, p.pd)]);
-      dso += ud - uM;
-      ds += ud - uM + ST_DAY_MONTH_SHARE * m;
+      dso += w * (ud - uM);
+      ds += w * (ud - uM + ST_DAY_MONTH_SHARE * m);
     }
-    const f = ST_SCALE / sets.length;
+    const f = ST_SCALE / wSum;
     return { year: ys * f, monthOwn: mo * f, month: ms * f, dayOwn: dso * f, day: ds * f };
   }
   // 풀이용 — 가장 아래층 기둥이 상태를 어떻게 바꾸는지(묶음 평균): 균형 r의 전후, 십성군별 실효 변화, 천간만·지지만 들어왔을 때의 몫
+  // (explain과 dwLevel은 본 판정의 엔진에서만 쓴다 — 목표값을 고정한 엔진에서는 부르지 않는다)
   function explain(dwP, yP, mP, dP) {
     const o = { own: 0, rB: 0, rA: 0, rT: 0, dB: 0, dI: 0, dIe: 0, dW: 0, dG: 0, dO: 0, fS: 0, fB: 0 };
     for (let i = 0; i < sets.length; i++) {
@@ -2873,6 +2892,83 @@ function stateEngineFor(prof) {
   _stCache.set(key, out);
   return out;
 }
+/* v1.23 목표 균형값에 대한 민감도 — 묶음마다의 목표값(0.58~0.69)은 맞춘 기록으로는 서로 가려지지 않는다.
+   균형이 늘 목표 아래에 있는 명식은 목표를 어디에 두어도 판정이 같지만, 균형이 중간쯤인 명식은 목표의 자리에 따라 순위가 크게 달라진다.
+   목표를 그 범위 안의 네 값으로 고정해 본 순위(위치)의 최소·최대를 내고, 폭이 넓으면 '목표값에 민감'으로 알린다. */
+const ST_RT_PROBE = [0.58, 0.62, 0.66, 0.69];
+const SENS_YEAR_GAP = 20,
+  SENS_MONTH_GAP = 0.25; // 91개 해 중 20칸, 120개 달 중 25%p
+function yearSens(prof, Y) {
+  if (!stateEngineFor(prof)) return null;
+  const key = `ysens|${profKey(prof)}|${Y}`;
+  if (_distCache.has(key)) return _distCache.get(key);
+  const yIdx = ((Y - 1984) % 60 + 60) % 60,
+    yP = [yIdx % 10, yIdx % 12],
+    dwY = dwForYear(prof.dw, prof.birthYear, Y);
+  const ranks = ST_RT_PROBE.map(t => {
+    const st = stateEngineFor(prof, t);
+    const lk = `yalt|${profKey(prof)}|${t}`;
+    let sorted = _distCache.get(lk);
+    if (!sorted) {
+      sorted = [];
+      for (let age = LIFE_AGES[0]; age <= LIFE_AGES[1]; age++) {
+        const y = prof.birthYear + age - 1,
+          yi = ((y - 1984) % 60 + 60) % 60,
+          dw = dwForYear(prof.dw, prof.birthYear, y);
+        sorted.push(st.parts(dw ? dw.p : null, [yi % 10, yi % 12]).year);
+      }
+      sorted.sort((a, b) => b - a);
+      cachePut(lk, sorted);
+    }
+    const s = st.parts(dwY ? dwY.p : null, yP).year;
+    let g = 0;
+    for (const x of sorted) if (x - s > 1e-9) g++;
+    return Math.min(g + 1, sorted.length);
+  });
+  const lo = Math.min(...ranks),
+    hi = Math.max(...ranks);
+  return cachePut(key, {
+    lo,
+    hi,
+    flag: hi - lo >= SENS_YEAR_GAP
+  });
+}
+function monthSens(prof, Y, mOrd) {
+  if (!stateEngineFor(prof)) return null;
+  const key = `msens|${profKey(prof)}|${Y}|${mOrd}`;
+  if (_distCache.has(key)) return _distCache.get(key);
+  const pcts = ST_RT_PROBE.map(t => {
+    const st = stateEngineFor(prof, t);
+    const lk = `malt|${profKey(prof)}|${t}|${Y}`;
+    let tab = _distCache.get(lk);
+    if (!tab) {
+      const by = {},
+        all = [];
+      for (let yy = Y - MONTH_WIN_YEARS / 2; yy < Y + MONTH_WIN_YEARS / 2; yy++) {
+        const yi = ((yy - 1984) % 60 + 60) % 60,
+          yP = [yi % 10, yi % 12];
+        for (const me of monthEvalsOfYear(prof, yy)) {
+          const s = st.parts(me.dwP ? me.dwP.p : null, yP, me.ev.luckP).month;
+          all.push(s);
+          if (yy === Y) by[me.mOrd] = s;
+        }
+      }
+      all.sort((a, b) => b - a);
+      tab = cachePut(lk, {
+        by,
+        all
+      });
+    }
+    return pctRank(tab.by[mOrd], tab.all);
+  });
+  const lo = Math.min(...pcts),
+    hi = Math.max(...pcts);
+  return cachePut(key, {
+    lo,
+    hi,
+    flag: hi - lo >= SENS_MONTH_GAP
+  });
+}
 // 기존 방식의 월운 분포(견줘 보기용)
 function monthDist0(prof, Y) {
   const key = `mdist0|${profKey(prof)}|${Y}`;
@@ -2887,28 +2983,93 @@ function monthDist0(prof, Y) {
 
 /* v1.20.2 풀이를 상태 판정에 맞추는 도우미 */
 // 영역 점수: 기존 계산(사건 포함) 위에, 새 판정과 기존 판정의 차이를 그 운의 십성이 맡은 영역으로 나눠 얹는다 — 영역 풀이가 등급과 같은 방향을 보게
-function stAdjustAreas(ev, prof, oldScore, sorted0, pct) {
-  if (!sorted0 || !sorted0.length) return;
-  if (!ev.areas0) ev.areas0 = { ...ev.areas };
-  const n = sorted0.length;
-  const delta = sorted0[Math.max(0, Math.min(n - 1, Math.round(pct * (n - 1))))] - oldScore;
+function stAdjValues(areas0, split0, luckP, prof, delta) {
   const dayEl = STEM_EL[prof.dayStem];
-  const rs = ((STEM_EL[ev.luckP[0]] - dayEl) % 5 + 5) % 5, rb = ((STEM_EL[BRANCH_MAIN[ev.luckP[1]]] - dayEl) % 5 + 5) % 5;
-  const out = { ...ev.areas0 };
-  for (const m of [AREA_BY_RELIDX[rs], AREA_BY_RELIDX[rb]]) for (const k in m) out[k] += delta * 0.5 * m[k];
-  ev.areas = out;
+  const rs = ((STEM_EL[luckP[0]] - dayEl) % 5 + 5) % 5, rb = ((STEM_EL[BRANCH_MAIN[luckP[1]]] - dayEl) % 5 + 5) % 5;
+  const areas = { ...areas0 };
+  for (const m of [AREA_BY_RELIDX[rs], AREA_BY_RELIDX[rb]]) for (const k in m) areas[k] += delta * 0.5 * m[k];
   // v1.21 직업/문서·시험 갈래에도 같은 차이를 얹는다 — 관성의 몫은 직업, 인성의 몫은 문서·시험
-  if (ev.docSplit) {
-    if (!ev.docSplit0) ev.docSplit0 = { ...ev.docSplit };
-    const sp = { ...ev.docSplit0 };
+  let split = null;
+  if (split0) {
+    split = { ...split0 };
     for (const r of [rs, rb]) {
       const dv = delta * 0.5 * (AREA_BY_RELIDX[r].doc || 0);
       if (!dv) continue;
-      sp.work += dv * (r === 3 ? 1 : DOC_AUX);
-      sp.paper += dv * (r === 4 ? 1 : DOC_AUX);
+      split.work += dv * (r === 3 ? 1 : DOC_AUX);
+      split.paper += dv * (r === 4 ? 1 : DOC_AUX);
     }
-    ev.docSplit = sp;
   }
+  return { areas, split };
+}
+const stDeltaAt = (sorted0, pct, oldScore) => sorted0[Math.max(0, Math.min(sorted0.length - 1, Math.round(pct * (sorted0.length - 1))))] - oldScore;
+function stAdjustAreas(ev, prof, oldScore, sorted0, pct) {
+  if (!sorted0 || !sorted0.length) return;
+  if (!ev.areas0) ev.areas0 = { ...ev.areas };
+  if (ev.docSplit && !ev.docSplit0) ev.docSplit0 = { ...ev.docSplit };
+  const r = stAdjValues(ev.areas0, ev.docSplit ? ev.docSplit0 : null, ev.luckP, prof, stDeltaAt(sorted0, pct, oldScore));
+  ev.areas = r.areas;
+  if (r.split) ev.docSplit = r.split;
+}
+/* v1.23 분야 표시의 기준선 — '조심'이 늘 뜨는 쏠림을 없앤다.
+   분야 값의 절대 크기(±0.3) 대신 등급과 같은 분포(일운: 그 절기년의 날들, 월운: 전후 10년 120개 달, 년운: 91개 해) 안에서의 자리로 정한다.
+   위쪽 hiShare 안이면 힘 실림, 아래쪽 loShare 안이면 조심. 비율은 그 층의 길·흉 비율과 같게 둔다. */
+function catCutsOf(rows, hiShare, loShare) {
+  const out = {};
+  for (const cat of ["money", "work", "paper", "love", "health"]) {
+    const vs = rows.map(r => catValue(cat, {
+      areas: r.areas,
+      docSplit: r.split
+    })).sort((a, b) => a - b);
+    const n = vs.length;
+    if (n < 8) continue;
+    out[cat] = [vs[Math.floor(loShare * (n - 1))], vs[Math.ceil((1 - hiShare) * (n - 1))], vs[Math.floor(n / 2)]]; // [조심 경계, 힘 실림 경계, 가운데 값]
+  }
+  return out;
+}
+function dayCatQ(prof, Y) {
+  const key = `dcq|${profKey(prof)}|${Y}`;
+  if (_distCache.has(key)) return _distCache.get(key);
+  const dd = dayDist(prof, Y),
+    st = stateEngineFor(prof);
+  const rows = dd.days.map(x => st ? stAdjValues(x.ar, x.ds, x.lp, prof, stDeltaAt(dd.sorted0, pctRank(x.score, dd.sorted), x.score0)) : {
+    areas: x.ar,
+    split: x.ds
+  });
+  return cachePut(key, catCutsOf(rows, CUT_DAY[1], 1 - CUT_DAY[2]));
+}
+function monthCatQ(prof, Y) {
+  const key = `mcq|${profKey(prof)}|${Y}`;
+  if (_distCache.has(key)) return _distCache.get(key);
+  const st = stateEngineFor(prof),
+    md = monthDist(prof, Y),
+    md0 = monthDist0(prof, Y);
+  const rows = [];
+  for (let yy = Y - MONTH_WIN_YEARS / 2; yy < Y + MONTH_WIN_YEARS / 2; yy++) for (const me of monthEvalsOfYear(prof, yy)) {
+    const a0 = me.ev.areas0 || me.ev.areas,
+      s0 = me.ev.docSplit ? me.ev.docSplit0 || me.ev.docSplit : null;
+    rows.push(st ? stAdjValues(a0, s0, me.ev.luckP, prof, stDeltaAt(md0, pctRank(me.score, md), me.score0)) : {
+      areas: a0,
+      split: s0
+    });
+  }
+  return cachePut(key, catCutsOf(rows, CUT_MONTH[0], 1 - CUT_MONTH[1]));
+}
+function yearCatQ(prof) {
+  const key = `ycq|${profKey(prof)}`;
+  if (_distCache.has(key)) return _distCache.get(key);
+  const yd = yearDist(prof),
+    st = stateEngineFor(prof),
+    n = yd.list.length;
+  const rows = yd.list.map(x => {
+    if (!st) return {
+      areas: x.ar,
+      split: x.ds
+    };
+    let g = 0;
+    for (const s of yd.sorted) if (s - x.score > 1e-9) g++;
+    return stAdjValues(x.ar, x.ds, x.lp, prof, stDeltaAt(yd.sorted0, Math.min(g, n - 1) / Math.max(1, n - 1), x.score0));
+  });
+  return cachePut(key, catCutsOf(rows, 0.25, 0.25));
 }
 // 그 운의 천간(which 0)·지지(which 1)가 이로운가 — 상태 판정이면 그때의 상태에서 그 글자만 들어왔을 때의 몫, 아니면 기존 희기
 function stFavOr(a, prof, kind, which) {
@@ -2978,7 +3139,10 @@ function dayDist(prof, Y) {
       mOrd,
       score: __st ? __st.parts(__dw ? __dw.p : null, p.yearP, p.monthP, p.dayP).day : __s0,
       score0: __s0,
-      samhyung: ev.samhyung
+      samhyung: ev.samhyung,
+      ar: { ...ev.areas },
+      ds: ev.docSplit ? { ...ev.docSplit } : null,
+      lp: p.dayP // v1.23 분야 표시의 기준선용
     });
   }
   const out = {
@@ -3071,7 +3235,10 @@ function yearDist(prof) {
       year,
       age,
       score: __st ? __st.parts(__dw ? __dw.p : null, [yIdx % 10, yIdx % 12]).year : ev.score,
-      score0: ev.score
+      score0: ev.score,
+      ar: { ...ev.areas },
+      ds: ev.docSplit ? { ...ev.docSplit } : null,
+      lp: [yIdx % 10, yIdx % 12] // v1.23 분야 표시의 기준선용
     });
   }
   const out = {
@@ -3140,14 +3307,27 @@ function analyzeDay(prof, y, m, d) {
     stAdjustAreas(ev, prof, stAlt.score, __dd.sorted0, pct);
   }
   ev.events.sort((a, b) => b.w - a.w);
+  // v1.23 오늘 자체: 같은 절기월의 날들 가운데 몇 번째인가 — 달의 몫은 그 달의 모든 날에 똑같이 얹히므로, 달 안의 순서는 그날 글자의 몫만으로 정해진다
+  const __inM = __dd.days.filter(x => x.mOrd === mOrd);
+  let __gm = 0;
+  for (const x of __inM) if (x.score - ev.score > 1e-9) __gm++;
   return {
     ...ev,
     grade: GRADES[gi],
     pct,
     dwUsed,
-    mixed: mixedOf(ev.areas, gi >= 3, "day"),
+    mixed: mixedFit(mixedOf(ev.areas, gi >= 3, "day"), {
+      areas: ev.areas,
+      docSplit: ev.docSplit,
+      catQ: dayCatQ(prof, Y)
+    }),
     forced: gi !== rawGi,
-    stAlt
+    stAlt,
+    inMonth: __inM.length ? {
+      rank: Math.min(__gm + 1, __inM.length),
+      total: __inM.length
+    } : null,
+    catQ: dayCatQ(prof, Y)
   }; // forced: 백분위와 등급이 어긋남(삼형 보정)
 }
 
@@ -3160,12 +3340,13 @@ function withEunNeun(word) {
 
 // 월운 반전 단서 — 계산 결과에서만 도출 (영역 부호 분리 → 없으면 달 안 상·하위 구간)
 function monthClue(prof, Y, mOrd, ev, gi) {
-  const ent = AREAS.map(k => [k, ev.areas[k]]);
+  const rel = areaRel(ev); // v1.23 카드와 같은 기준(±SIGN_TH가 카드의 경계)
+  const ent = AREAS.map(k => [k, rel[k]]);
   const top = ent.reduce((a, b) => b[1] > a[1] ? b : a);
   const bot = ent.reduce((a, b) => b[1] < a[1] ? b : a);
-  if (gi === 1 && bot[1] <= -CLUE_MIN) return `다만 ${AREA_KO[bot[0]]} 쪽은 조심하세요.`;
-  if (gi === 3 && top[1] >= CLUE_MIN) return `다만 ${AREA_KO[top[0]]} 쪽은 오히려 풀립니다.`;
-  if (gi === 2 && top[1] >= CLUE_MIN && bot[1] <= -CLUE_MIN) return `${AREA_KO[top[0]]}에는 힘이 실리고, ${withEunNeun(AREA_KO[bot[0]])} 무겁게 갑니다.`;
+  if (gi === 1 && bot[1] <= -SIGN_TH) return `다만 ${AREA_KO[bot[0]]} 쪽은 조심하세요.`;
+  if (gi === 3 && top[1] >= SIGN_TH) return `다만 ${AREA_KO[top[0]]} 쪽은 오히려 풀립니다.`;
+  if (gi === 2 && top[1] >= SIGN_TH && bot[1] <= -SIGN_TH) return `${AREA_KO[top[0]]}에는 힘이 실리고, ${withEunNeun(AREA_KO[bot[0]])} 무겁게 갑니다.`;
   const days = dayDist(prof, Y).days.filter(x => x.mOrd === mOrd);
   if (days.length >= 9) {
     const third = Math.floor(days.length / 3);
@@ -3219,7 +3400,12 @@ function analyzeMonth(prof, y, m, d) {
     ev.yearCtx = (0.5 - __g / Math.max(1, __yd.sorted.length - 1)) * 9;
     stAdjustAreas(ev, prof, me.score0, monthDist0(prof, Y), pct);
   } else if (ev.samhyung && gi < 2) gi = 2; // 삼형 완성 달: A·B급 공통으로 길 금지(상한 평) — 상태 판정에는 강제 없음
-  const clue = monthClue(prof, Y, mOrd, ev, gi);
+  const __evq = {
+    areas: ev.areas,
+    docSplit: ev.docSplit,
+    catQ: monthCatQ(prof, Y)
+  }; // v1.23 문장·배지도 카드와 같은 기준으로
+  const clue = monthClue(prof, Y, mOrd, __evq, gi);
   ev.events.sort((a, b) => b.w - a.w);
   return {
     ...ev,
@@ -3227,11 +3413,17 @@ function analyzeMonth(prof, y, m, d) {
     pct,
     clue,
     dwUsed: me.dwP,
-    mixed: mixedOf(ev.areas, gi === 3, "month"),
+    mixed: mixedFit(mixedOf(ev.areas, gi === 3, "month"), __evq),
     forced: gi !== rawGi,
     sajuYear: Y,
     mOrd,
-    stAlt
+    stAlt,
+    catQ: monthCatQ(prof, Y),
+    sens: (s => s && {
+      ...s,
+      lo: Math.min(s.lo, pct),
+      hi: Math.max(s.hi, pct)
+    })(monthSens(prof, Y, mOrd))
   };
 }
 
@@ -3243,9 +3435,18 @@ function tagOfMonth(me, wantSign) {
   return "상대 순위"; // 절대 부호는 반대지만 그 해 안에서 상대적으로 상·하위인 달
 }
 function buildYearProfile(prof, Y, ev) {
-  const ent = AREAS.map(k => [k, ev.areas[k]]);
-  const topArea = ent.reduce((a, b) => b[1] > a[1] ? b : a)[0];
-  const bottomArea = ent.reduce((a, b) => b[1] < a[1] ? b : a)[0];
+  const rel = areaRel({
+    areas: ev.areas,
+    docSplit: ev.docSplit,
+    catQ: yearCatQ(prof)
+  }); // v1.23 카드와 같은 기준
+  const ent = AREAS.map(k => [k, rel[k]]);
+  const __top = ent.reduce((a, b) => b[1] > a[1] ? b : a),
+    __bot = ent.reduce((a, b) => b[1] < a[1] ? b : a);
+  const topArea = __top[0],
+    bottomArea = __bot[0];
+  const topOn = __top[1] >= SIGN_TH,
+    bottomOn = __bot[1] <= -SIGN_TH; // 카드가 힘 실림·조심일 때만 그 영역을 말한다
   const mes = monthEvalsOfYear(prof, Y);
   mes.forEach(me => me.ev.events.sort((a, b) => b.w - a.w));
   const nameOf = mo => mo === 12 ? "이듬해 1월" : `${mo + 1}월`; // 丑월은 절기년의 이듬해 양력 1월
@@ -3266,6 +3467,8 @@ function buildYearProfile(prof, Y, ev) {
   return {
     topArea,
     bottomArea,
+    topOn,
+    bottomOn,
     good,
     bad
   };
@@ -3343,10 +3546,20 @@ function analyzeYear(prof, y, m, d) {
     },
     yearProfile,
     sajuYear: Y,
-    mixed: mixedOf(ev.areas, topPct >= 75, "year"),
+    mixed: mixedFit(mixedOf(ev.areas, topPct >= 75, "year"), {
+      areas: ev.areas,
+      docSplit: ev.docSplit,
+      catQ: yearCatQ(prof)
+    }),
     dwUsed,
     dwSwitch,
-    stAlt
+    stAlt,
+    catQ: yearCatQ(prof),
+    sens: (s => s && {
+      ...s,
+      lo: Math.min(s.lo, rank),
+      hi: Math.max(s.hi, rank)
+    })(yearSens(prof, Y))
   };
 }
 
@@ -4851,7 +5064,8 @@ function yearTotalText(a, prof) {
   const ss = (SS_LIB[srcTg] || SS_LIB[a.tgS])[lean];
   const scene = ss ? ` ${ss.scenes[pos.rank % ss.scenes.length]}.` : "";
   const d = `평생 아흔한 해 중 ${pos.rank}번째(상위 ${pos.topPct}%)의 해. ${frame}${scene}`;
-  const c = `${ss ? ss.do + "." : ""} 힘 실리는 영역은 ${AREA_KO[yp.topArea]}, 짐이 되기 쉬운 영역은 ${AREA_KO[yp.bottomArea]}.`.trim(); // v1.8: 좋은 달·조심할 달은 핵심 ④ 달력으로 이동
+  const areaSay = yp.topOn && yp.bottomOn ? ` 힘 실리는 영역은 ${AREA_KO[yp.topArea]}, 짐이 되기 쉬운 영역은 ${AREA_KO[yp.bottomArea]}.` : yp.topOn ? ` 힘 실리는 영역은 ${AREA_KO[yp.topArea]}.` : yp.bottomOn ? ` 짐이 되기 쉬운 영역은 ${AREA_KO[yp.bottomArea]}.` : " 영역마다의 기울기는 크지 않습니다."; // v1.23 카드가 힘 실림·조심일 때만 영역을 말한다
+  const c = `${ss ? ss.do + "." : ""}${areaSay}`.trim(); // v1.8: 좋은 달·조심할 달은 핵심 ④ 달력으로 이동
   return {
     d: perWord(d, "year"),
     c: perWord(c, "year")
@@ -5236,19 +5450,20 @@ const AREA_MOVE = {
 const MOVE_NEUTRAL = ["하던 일을 평소 속도로 — 오늘은 바닥을 다지는 날.", "미뤄 둔 작은 일 하나를 끝낸다.", "결정은 미루고 실행만 한다.", "내일을 위한 준비(연락·예약·정리)에 쓴다.", "사람보다 일, 일보다 몸을 먼저 챙긴다.", "오늘 끝낼 것 하나를 정오 전에 정한다."];
 const MOVE_GOOD_GENERIC = ["미뤄 둔 것 중 가장 큰 것 하나를 오늘 한다.", "오늘 꺼낸 말과 일은 멀리 간다 — 큰 것을 꺼낸다."];
 const MOVE_BAD_GENERIC = ["새로 벌이지 않는 것이 오늘 가장 큰 결정.", "오늘 참은 것은 내일 전부 돌아온다 — 지킨다."];
-const MOVE_TH = 0.25;
+const MOVE_TH = 0.25; // (v1.23부터 쓰지 않음 — 할 일·피할 일은 분야 카드의 경계를 따른다)
 function coreMove(a, seed, kind = "day") {
-  const ent = AREAS.map(k => [k, a.areas[k]]);
+  const rel = areaRel(a); // v1.23 카드와 같은 기준 — 카드가 힘 실림·조심인 영역만 고른다
+  const ent = AREAS.map(k => [k, rel[k]]);
   const top = ent.reduce((x, y) => y[1] > x[1] ? y : x);
   const bot = ent.reduce((x, y) => y[1] < x[1] ? y : x);
   const key = a.grade ? a.grade.key : a.position.topPct <= 25 ? "good" : a.position.topPct >= 75 ? "warn" : "flat";
-  const hasTop = top[1] >= MOVE_TH,
-    hasBot = bot[1] <= -MOVE_TH;
+  const hasTop = top[1] >= SIGN_TH,
+    hasBot = bot[1] <= -SIGN_TH;
   let t, tag;
   if (key === "warn" || key === "bad") {
     if (hasBot) {
       t = `피할 일 — ${pick(AREA_MOVE[bot[0]].n, seed, 3)}`;
-      tag = `${AREA_KO[bot[0]]} ${bot[1].toFixed(1)}`;
+      tag = `${AREA_KO[bot[0]]} 조심`;
     } else {
       t = pick(MOVE_BAD_GENERIC, seed, 3);
       tag = "방어";
@@ -5259,7 +5474,7 @@ function coreMove(a, seed, kind = "day") {
   } else if (key === "best" || key === "good") {
     if (hasTop) {
       t = `할 일 — ${pick(AREA_MOVE[top[0]].p, seed, 3)}`;
-      tag = `${AREA_KO[top[0]]} +${top[1].toFixed(1)}`;
+      tag = `${AREA_KO[top[0]]} 힘 실림`;
     } else {
       t = pick(MOVE_GOOD_GENERIC, seed, 3);
       tag = "순풍";
@@ -5268,10 +5483,10 @@ function coreMove(a, seed, kind = "day") {
   } else {
     if (hasTop && top[1] >= -bot[1]) {
       t = `할 일 — ${pick(AREA_MOVE[top[0]].p, seed, 3)}`;
-      tag = `${AREA_KO[top[0]]} +${top[1].toFixed(1)}`;
+      tag = `${AREA_KO[top[0]]} 힘 실림`;
     } else if (hasBot) {
       t = `피할 일 — ${pick(AREA_MOVE[bot[0]].n, seed, 3)}`;
-      tag = `${AREA_KO[bot[0]]} ${bot[1].toFixed(1)}`;
+      tag = `${AREA_KO[bot[0]]} 조심`;
     } else {
       t = pick(MOVE_NEUTRAL, seed, 3);
       tag = "기울기 없음";
@@ -5539,9 +5754,46 @@ const SIGN_TH = 0.3;
 function catValue(cat, a) {
   return (cat === "work" || cat === "paper") && a.docSplit ? a.docSplit[cat] : a.areas[CAT_AREA[cat]];
 }
+const CAT_MIN_GAP = 0.05; // 가운데 값과 이만큼도 차이 나지 않으면 보통
 function catSign(cat, a) {
   const v = catValue(cat, a);
+  const q = a.catQ && a.catQ[cat]; // v1.23 그 층의 분포에서 잡은 경계(없으면 예전의 절대 문턱)
+  if (q) return v >= q[1] && v - q[2] >= CAT_MIN_GAP ? "p" : v <= q[0] && q[2] - v >= CAT_MIN_GAP ? "n" : "0";
   return v >= SIGN_TH ? "p" : v <= -SIGN_TH ? "n" : "0";
+}
+/* v1.23 문장과 배지도 분야 카드와 같은 기준으로 고른다 — 영역 값의 절대 크기를 읽으면, 늘 낮게 나오는 영역이 날마다 '조심할 곳'으로 뽑힌다.
+   catRel: 가운데 값에서 카드의 경계까지를 1로 본 거리. 1 이상이면 힘 실림, −1 이하면 조심 — catSign과 언제나 같은 판정.
+   areaRel: 영역(문서·명예, 재물, 관계, 건강·이동)의 상대 자리를 SIGN_TH에 맞춰 옮긴 값 — ±0.3이 카드의 경계.
+            문서·명예는 직업운과 문서·시험운 가운데 더 뚜렷한 쪽을 따르고, 둘이 반대로 갈리면 0(어느 쪽으로도 말하지 않는다).
+   경계(catQ)가 없는 판정에서는 예전처럼 절대값을 그대로 쓴다. */
+const AREA_CATS = { doc: ["work", "paper"], money: ["money"], rel: ["love"], body: ["health"] };
+function catRel(cat, a) {
+  const s = catSign(cat, a),
+    v = catValue(cat, a),
+    q = a.catQ && a.catQ[cat];
+  let r = !q ? v / SIGN_TH : v >= q[2] ? (v - q[2]) / Math.max(q[1] - q[2], CAT_MIN_GAP) : -(q[2] - v) / Math.max(q[2] - q[0], CAT_MIN_GAP);
+  if (!isFinite(r)) r = 0;
+  return s === "p" ? Math.max(r, 1) : s === "n" ? Math.min(r, -1) : Math.max(-0.999, Math.min(0.999, r));
+}
+function areaRel(a) {
+  const out = {};
+  for (const k of AREAS) {
+    const rs = AREA_CATS[k].map(c => catRel(c, a));
+    const hi = Math.max(...rs),
+      lo = Math.min(...rs);
+    out[k] = SIGN_TH * (hi >= 1 && lo <= -1 ? 0 : hi >= -lo ? hi : lo);
+  }
+  return out;
+}
+// 엇갈림 배지는 카드와 같은 쪽을 가리키는 영역만 남긴다(카드가 보통인 영역은 뺀다). 남는 것이 없으면 배지를 내지 않는다
+function mixedFit(mx, a) {
+  if (!mx) return null;
+  const rel = areaRel(a);
+  const up = mx.up.filter(k => rel[k] >= SIGN_TH),
+    down = mx.down.filter(k => rel[k] <= -SIGN_TH);
+  if (mx.kind === "엇갈림") return up.length && down.length ? { ...mx, up, down } : null;
+  if (mx.kind === "한쪽 무거움") return down.length ? { ...mx, down } : null;
+  return up.length ? { ...mx, up } : null;
 }
 /* 이벤트 절만 뽑기 (overlayCat의 기본문 결합 없이) */
 function overlayClause(cat, a) {
@@ -6092,7 +6344,8 @@ function luckStory(kind, a, prof, seed = 0, pillars = null, date = null) {
   let evTxt = "";
   if (a.samhyung) evTxt = kind === "month" ? "삼형이 걸린 달이라 서명·언쟁·수술 결정은 미룹니다." : "삼형의 글자가 맞물리는 날이라 서명과 언쟁만은 피합니다.";else if (evs[0]) evTxt = `변수는 ${tagOf(evs[0])} — ${first(evs[0].act || evs[0].d)}`;
   /* 4. 할 일 또는 조심할 곳 — 하나만 */
-  const ent = AREAS.map(k => [k, a.areas[k]]);
+  const __rel = areaRel(a); // v1.23 카드와 같은 기준
+  const ent = AREAS.map(k => [k, __rel[k]]);
   const best = ent.reduce((x, y) => y[1] > x[1] ? y : x), worst = ent.reduce((x, y) => y[1] < x[1] ? y : x);
   let doTxt = "";
   if (!heavy && best[1] >= 0.3) doTxt = `할 일은 ${AREA_KO[best[0]]} 쪽 — ${AREA_PUSH[best[0]]}입니다.`;else if (worst[1] <= -0.3) doTxt = `조심할 곳은 ${AREA_KO[worst[0]]} 쪽 — ${AREA_HOLD[worst[0]]}입니다.`;
@@ -6120,9 +6373,9 @@ function luckStory(kind, a, prof, seed = 0, pillars = null, date = null) {
       const x = at(k);
       if (x && (x.pa.grade.key === "best" || x.pa.grade.key === "good")) next = ` 가까운 좋은 날은 ${x.D.getUTCMonth() + 1}/${x.D.getUTCDate()}입니다.`;
     }
-    const isHeavy = x => !!x && (x.pa.grade.key === "warn" || x.pa.grade.key === "bad" || x.pa.areas.body <= -1.2);
+    const isHeavy = x => !!x && (x.pa.grade.key === "warn" || x.pa.grade.key === "bad" || x.pa.areas.body <= -1.2 && catSign("health", x.pa) === "n");
     const p1 = isHeavy(at(-1)), p2 = isHeavy(at(-2));
-    const todayHeavy = heavy || a.areas.body <= -1.0;
+    const todayHeavy = heavy || a.areas.body <= -1.0 && catSign("health", a) === "n"; // v1.23 몸 영역은 건강운 카드가 조심일 때만 센다
     if (p1 && p2) streak = todayHeavy ? " 사흘째 무거운 날이라 오늘은 회복이 먼저입니다." : " 이틀 무거웠던 뒤라 몸은 하루 더 살펴 주세요.";else if (p1 && todayHeavy) streak = " 어제에 이어 무거운 날이라 수습과 회복이 먼저입니다.";
   }
   return [`${base} ${likely} ${why}${mixedTxt}`.replace(/\s+/g, " ").trim(), `${evTxt} ${doTxt} ${close}${next}${streak}`.replace(/\s+/g, " ").trim()].filter(Boolean);
@@ -6212,14 +6465,15 @@ function yearReport(a, prof, seed = 0) {
   const cut = s => first(s, "month").split(" — ")[0].replace(/\.$/, "");
   sections.push({ h: "시기별로 보면", t: `${seasonLines.join(", ")}입니다. 정점은 ${nameOf(peak.mOrd)} — ${peakAct ? cut(peakAct.act) : "미뤄 둔 가장 큰 것을 이 달에 꺼내세요"}. 바닥은 ${nameOf(trough.mOrd)} — ${troughAct ? cut(troughAct.act) : "새로 벌이지 않고 정리만 하세요"}.` });
   /* 5. 분야별 */
-  const ent = AREAS.map(k => [k, a.areas[k]]);
+  const __relY = areaRel(a); // v1.23 카드와 같은 기준
+  const ent = AREAS.map(k => [k, __relY[k]]);
   const worstK = ent.reduce((x, y) => y[1] < x[1] ? y : x)[0], bestK = ent.reduce((x, y) => y[1] > x[1] ? y : x)[0];
   const areaLines = AREAS.map(k => {
-    const v = a.areas[k];
+    const v = __relY[k];
     const best = mes.reduce((x, y) => y.ev.areas[k] > x.ev.areas[k] ? y : x), worst = mes.reduce((x, y) => y.ev.areas[k] < x.ev.areas[k] ? y : x);
     return `${AREA_KO[k]}${josaOf(AREA_KO[k], J_EUN)} ${v >= 0.3 ? "힘이 실립니다" : v <= -0.3 ? "짐이 되기 쉽습니다" : "무던합니다"}(${nameOf(best.mOrd)}이 가장 순하고 ${nameOf(worst.mOrd)}이 가장 무거움).`;
   });
-  const areaTip = a.areas[worstK] <= -0.3 ? ` ${AREA_KO[worstK]} 쪽은 ${AREA_HOLD[worstK]}이 답입니다.` : a.areas[bestK] >= 0.3 ? ` ${AREA_KO[bestK]} 쪽은 ${AREA_PUSH[bestK]}이 답입니다.` : "";
+  const areaTip = __relY[worstK] <= -0.3 ? ` ${AREA_KO[worstK]} 쪽은 ${AREA_HOLD[worstK]}이 답입니다.` : __relY[bestK] >= 0.3 ? ` ${AREA_KO[bestK]} 쪽은 ${AREA_PUSH[bestK]}이 답입니다.` : "";
   sections.push({ h: "분야별로 보면", t: areaLines.join(" ") + areaTip });
   /* 6. 조심할 일 — 셋까지 */
   const cautions = [];
@@ -6272,9 +6526,7 @@ const css = `
 .sj-gender button+button{border-left:1px solid #C9BCA0}
 .sj-checks{display:flex;gap:14px;margin-top:11px;flex-wrap:wrap}
 .sj-checks label{font-size:12.5px;color:#5C543F;display:flex;align-items:center;gap:6px;cursor:pointer}
-.sj-checks label.sj-zi-row{flex-basis:100%;flex-direction:column;align-items:stretch;gap:5px;cursor:default}
-.sj-zi{height:36px;width:100%;border:1px solid #C9BCA0;background:#fff;border-radius:5px;padding:0 8px;font-size:14px;font-family:inherit;color:#26221C}
-.sj-zi:disabled{opacity:.45}
+.sj-zi-note{flex-basis:100%;font-size:11.5px;color:#8A7F66;line-height:1.5;margin-top:-6px}
 .sj-btn{height:46px;width:100%;background:#26221C;color:#F3EDDF;border:none;border-radius:5px;font-size:15px;font-weight:700;letter-spacing:.2em;cursor:pointer;font-family:inherit;align-self:end}
 .sj-btn:hover{background:#3a3328}
 .sj-btn:focus-visible{outline:2px solid #B8352B;outline-offset:2px}
@@ -6711,18 +6963,9 @@ const STR_CONCL = {
   신강: "일을 만들고 책임지는 자리로 가세요. 힘을 쓸 통로가 없으면 그 힘이 고집과 충돌로 새어 나갑니다.",
   중화: "운에 일희일비하지 말고 꾸준함으로 승부하세요. 평균 이상을 오래 유지하는 것이 이 사주의 가장 강한 전략입니다."
 };
-/* v1.22 밤 11시대 출생의 날짜·시주 처리 — 생시는 실제 시각을 그대로 넣고, 세는 방식만 고른다 */
-const ZI_MODES = [{
-  k: "C",
-  t: "23시에 날 바뀜 (기본)"
-}, {
-  k: "B",
-  t: "자정에 날 바뀜 · 시주 이어 감 (야자시)"
-}, {
-  k: "A",
-  t: "자정에 날 바뀜 · 시주 그날 기준 (이전 판의 야자시)"
-}];
-const ziOf = v => v.zi || (v.yajasi ? "A" : "C"); // 이전 판에서 저장한 '야자시 적용' 프로필은 같은 명식이 나오도록 A로 읽는다
+/* 밤 11시대 출생의 날짜·시주 처리 — '야자시 적용' 체크 하나(v1.23). 켜면 "B", 끄면 "C".
+   v1.22의 세 갈래 고르기는 없앴다. "A"는 그렇게 저장된 명식에만 남아 있고, 체크를 껐다 켜면 "B"가 된다 */
+const ziOf = v => v.zi || (v.yajasi ? "A" : "C"); // v1.21까지 '야자시 적용'으로 저장한 프로필은 같은 명식이 나오도록 A로 읽는다
 function SajuFortune() {
   const [name, setName] = useState("");
   const [date, setDate] = useState(""); // 배포본: 초기 공란(저장 프로필은 아래 loadProfile로 복원)
@@ -7028,18 +7271,15 @@ function SajuFortune() {
     type: "checkbox",
     checked: noTime,
     onChange: e => setNoTime(e.target.checked)
-  }), " \uCD9C\uC0DD \uC2DC\uAC04 \uBAA8\uB984"), /*#__PURE__*/React.createElement("label", {
-    className: "sj-zi-row"
-  }, "밤 11시대 출생 · 날과 시주를 세는 방식", /*#__PURE__*/React.createElement("select", {
+  }), " \uCD9C\uC0DD \uC2DC\uAC04 \uBAA8\uB984"), /*#__PURE__*/React.createElement("label", null, /*#__PURE__*/React.createElement("input", {
+    type: "checkbox",
     className: "sj-zi",
-    value: zi,
+    checked: zi !== "C",
     disabled: noTime,
-    "aria-label": "밤 11시대 출생의 날짜와 시주를 세는 방식",
-    onChange: e => setZi(e.target.value)
-  }, ZI_MODES.map(z => /*#__PURE__*/React.createElement("option", {
-    key: z.k,
-    value: z.k
-  }, z.t)))))), result && /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+    onChange: e => setZi(e.target.checked ? "B" : "C")
+  }), " 야자시 적용"), /*#__PURE__*/React.createElement("div", {
+    className: "sj-zi-note"
+  }, zi === "A" ? "이전 판 방식(시주를 그날 기준으로 셈)으로 저장된 명식입니다. 체크를 껐다 켜면 지금 방식(시주를 다음 날 기준으로 셈)이 됩니다." : "야자시 적용: 밤 11시대 출생을 그날로 봅니다. 끄면 밤 11시부터 다음 날로 봅니다."))), result && /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
     className: "sj-section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "sj-h"
@@ -7374,7 +7614,13 @@ function SajuFortune() {
     className: "sj-badge"
   }, "\uBD84\uD3EC \uC0C1\uC704 ", /*#__PURE__*/React.createElement("b", null, Math.max(1, Math.round(analysis.pct * 100)), "%")), analysis.stAlt && /*#__PURE__*/React.createElement("span", {
     className: "sj-badge"
-  }, "기존 방식 ", /*#__PURE__*/React.createElement("b", null, analysis.stAlt.grade ? analysis.stAlt.grade.ko : `${analysis.stAlt.rank}번째`)), /*#__PURE__*/React.createElement("span", {
+  }, "기존 방식 ", /*#__PURE__*/React.createElement("b", null, analysis.stAlt.grade ? analysis.stAlt.grade.ko : `${analysis.stAlt.rank}번째`)), analysis.inMonth && analysis.monthPct != null && /*#__PURE__*/React.createElement("span", {
+    className: "sj-badge"
+  }, "이달 흐름 ", /*#__PURE__*/React.createElement("b", null, analysis.monthPct < CUT_MONTH[0] ? "길" : analysis.monthPct < CUT_MONTH[1] ? "평" : "흉")), analysis.inMonth && /*#__PURE__*/React.createElement("span", {
+    className: "sj-badge"
+  }, "오늘 자체 · 이달 ", analysis.inMonth.total, "일 중 ", /*#__PURE__*/React.createElement("b", null, analysis.inMonth.rank, "번째")), analysis.sens && analysis.sens.flag && /*#__PURE__*/React.createElement("span", {
+    className: "sj-badge sj-mixed"
+  }, "목표값에 민감 · ", analysis.position ? `${analysis.sens.lo}~${analysis.sens.hi}번째` : `상위 ${Math.max(1, Math.round(analysis.sens.lo * 100))}~${Math.max(1, Math.round(analysis.sens.hi * 100))}%`), /*#__PURE__*/React.createElement("span", {
     className: "sj-badge"
   }, active.tabName, " \xB7 ", active.lab), /*#__PURE__*/React.createElement("span", {
     className: "sj-badge"
@@ -7470,7 +7716,7 @@ function SajuFortune() {
     className: "sj-text"
   }, "\uC774 \uC2DC\uAE30\uC5D0 \uC131\uB9BD\uD558\uB294 \uD569\xB7\uCDA9\xB7\uD615\xB7\uC2E0\uC0B4\uC774 \uC5C6\uC2B5\uB2C8\uB2E4. \uC624\uD589 \uD76C\uAE30\uC640 \uC2ED\uC774\uC6B4\uC131\uB9CC\uC73C\uB85C \uD310\uC815\uD588\uC2B5\uB2C8\uB2E4."))))))), /*#__PURE__*/React.createElement("div", {
     className: "sj-foot"
-  }, "절기는 천문 계산으로 미리 구한 절입 시각 표(1900~2150년)로 판정하고(입춘에 연주, 절입에 월주 전환), 일주는 60갑자 순환으로 냅니다. 출생 시각은 실제 시계 시각을 그대로 넣습니다. 출생 도시를 고르면 일주와 시주에만 경도에 따른 진태양시 보정(균시차 미적용)을 하고, 한국 서머타임(1948~1960, 1987~1988 일부 −60분)과 동경 127.5도 표준시 시기(1954.3.21~1961.8.9)를 반영합니다(출생 시간 모름이면 보정 생략). 밤 11시대에 태어난 경우 날짜와 시주를 세는 방식을 세 가지 중에서 고릅니다. 대운은 양남음녀 순행·음남양녀 역행으로 월주에서 출발하고, 교운은 출생 시각부터 절입까지의 날수를 3일 = 1년으로 환산해 날짜까지 냅니다. 대운이 바뀌는 해의 년운은 8월 4일의 대운으로 매기고, 다른 쪽 대운으로 본 순위를 함께 보입니다. 등급은 상태 판정으로 매깁니다 — 원국과 대운·세운·월운·일운을 한 상태로 놓고, 합·충·극·통관을 거친 뒤 일간이 받는 도움과 짐의 균형이 그 운의 글자로 얼마나 바뀌는지를 봅니다(같은 글자도 그때의 상태에 따라 값이 달라집니다. 종격·화격은 기존 방식). 등급은 전부 상대평가입니다 — 일운은 그 절기년의 날들 가운데 대길(상위 3%)·길(26%)·평(52%)·흉(16%)·대흉(하위 3%), 월운은 전후 10년 120개 절기월 가운데 길(상위 25%)·평(55%)·흉(하위 20%), 년운은 등급 대신 5~95세 아흔한 해 가운데 순위로 표시합니다. 등급 옆의 '기존 방식'은 글자마다 점수를 더하던 예전 판정입니다. 충·형·합·삼형 같은 사건은 '무엇이 움직이는가'를 보는 참고이고, 좋고 나쁨은 등급이 말합니다. 분야 운의 직업운과 문서·시험운은 같은 문서·명예 영역을 둘로 갈라 봅니다 — 자리·책임의 글자(관성)가 만든 몫은 직업운에, 문서·공부의 글자(인성)가 만든 몫은 문서·시험운에 온전히 싣고 서로에게는 절반만 싣습니다. 신살(역마·도화·화개)은 일지 삼합국, 천을귀인은 일간, 공망은 일주 순중 기준입니다. 저장된 사주는 이 기기·계정의 개인 저장 공간에만 보관됩니다. 기준일 운세는 그날 정오의 절기로 판정합니다. 모든 해석은 규칙 생성 문구로 오락·참고 목적입니다.")));
+  }, "절기는 천문 계산으로 미리 구한 절입 시각 표(1900~2150년)로 판정하고(입춘에 연주, 절입에 월주 전환), 일주는 60갑자 순환으로 냅니다. 출생 시각은 실제 시계 시각을 그대로 넣습니다. 출생 도시를 고르면 일주와 시주에만 경도에 따른 진태양시 보정(균시차 미적용)을 하고, 한국 서머타임(1948~1960, 1987~1988 일부 −60분)과 동경 127.5도 표준시 시기(1954.3.21~1961.8.9)를 반영합니다(출생 시간 모름이면 보정 생략). 밤 11시대에 태어난 경우 '야자시 적용'을 켜면 그날로 보고 시주만 다음 날 자시로 이어 가며, 끄면 밤 11시부터 다음 날로 봅니다. 대운은 양남음녀 순행·음남양녀 역행으로 월주에서 출발하고, 교운은 출생 시각부터 절입까지의 날수를 3일 = 1년으로 환산해 날짜까지 냅니다. 대운이 바뀌는 해의 년운은 8월 4일의 대운으로 매기고, 다른 쪽 대운으로 본 순위를 함께 보입니다. 등급은 상태 판정으로 매깁니다 — 원국과 대운·세운·월운·일운을 한 상태로 놓고, 합·충·극·통관을 거친 뒤 일간이 받는 도움과 짐의 균형이 그 운의 글자로 얼마나 바뀌는지를 봅니다(같은 글자도 그때의 상태에 따라 값이 달라집니다. 종격·화격은 기존 방식). 등급은 전부 상대평가입니다 — 일운은 그 절기년의 날들 가운데 대길(상위 3%)·길(26%)·평(52%)·흉(16%)·대흉(하위 3%), 월운은 전후 10년 120개 절기월 가운데 길(상위 25%)·평(55%)·흉(하위 20%), 년운은 등급 대신 5~95세 아흔한 해 가운데 순위로 표시합니다. 등급 옆의 '기존 방식'은 글자마다 점수를 더하던 예전 판정입니다. 일운의 등급은 그날 글자의 몫에 이달 점수의 0.4배를 더한 것입니다 — '이달 흐름'은 그 달의 등급이고, '오늘 자체'는 같은 절기월의 날들 가운데 그날 글자만으로 본 자리입니다(달이 좋아도 그 안에서 맨 뒤쪽이면 조심할 날). 균형이 중간쯤인 명식은 도움과 짐의 균형을 어디에 맞출지(목표값)에 따라 순위가 크게 달라집니다 — 목표값을 0.58~0.69에서 바꿔 본 순위의 폭이 넓은 해와 달에는 '목표값에 민감'과 그 범위를 함께 보이며, 그런 때는 한 줄 판정을 그대로 믿기 어렵습니다. 충·형·합·삼형 같은 사건은 '무엇이 움직이는가'를 보는 참고이고, 좋고 나쁨은 등급이 말합니다. 분야 운의 힘 실림·보통·조심은 그 분야 값이 같은 분포(일운은 그 절기년의 날들, 월운은 120개 달, 년운은 91개 해) 안에서 놓인 자리로 정합니다 — 위쪽은 힘 실림, 아래쪽은 조심이고 비율은 길·흉의 비율과 같습니다. 풀이의 '할 일·조심할 곳'과 '엇갈림' 표시도 같은 기준을 따라, 카드가 힘 실림·조심인 영역만 꼽습니다. 분야 운의 직업운과 문서·시험운은 같은 문서·명예 영역을 둘로 갈라 봅니다 — 자리·책임의 글자(관성)가 만든 몫은 직업운에, 문서·공부의 글자(인성)가 만든 몫은 문서·시험운에 온전히 싣고 서로에게는 절반만 싣습니다. 신살(역마·도화·화개)은 일지 삼합국, 천을귀인은 일간, 공망은 일주 순중 기준입니다. 저장된 사주는 이 기기·계정의 개인 저장 공간에만 보관됩니다. 기준일 운세는 그날 정오의 절기로 판정합니다. 모든 해석은 규칙 생성 문구로 오락·참고 목적입니다.")));
 }
 ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(SajuFortune));</script>
 <script>
